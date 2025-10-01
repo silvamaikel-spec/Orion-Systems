@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+
+<header>
+
+        <h1>Loja Orion Systems</h1>
+        <p>Excelência em serviços e produtos</p>
+    </header>
+
+    <nav>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeHrlC-z4KDPk7VbVH1tswcB8p337cRjnPljY9AVdSFSTWzSA/viewform?usp=header" target="_blank">Formulário</a>
+        <a href="contato.html">Contato</a>
+        <a href="index.html" >Cadastro</a>
+    </nav>
+    
+</header>
+
+<body>
+    
+
+</html>
+    <div id="etapa1">
+  <h3>Etapa 1: Dados Pessoais</h3>
+  <input type="text" placeholder="Nome"><br>
+  <input type="email" placeholder="E-mail"><br>
+  <button onclick="proximaEtapa()">Próxima</button>
+  <button onclick="proximaEtapa()">Enviar</button>
+</div>
+
+<div id="etapa2" style="display:none;">
+  <h3>Etapa 2: Endereço</h3>
+  <input type="text" placeholder="Rua"><br>
+  <input type="text" placeholder="Cidade"><br>
+  <button onclick="voltarEtapa()">Voltar</button>
+  <input type="submit" value="Finalizar">
+</div>
+
+<script>
+  function proximaEtapa() {
+    document.getElementById("etapa1").style.display = "none";
+    document.getElementById("etapa2").style.display = "block";
+  }
+
+  function voltarEtapa() {
+    document.getElementById("etapa2").style.display = "none";
+    document.getElementById("etapa1").style.display = "block";
+  }
+
+    function proximaEtapa() {
+        document.getElementById("etapa1").style.display = "none";
+        document.getElementById("etapa2").style.display = "block";
+    }
+</script>
+
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #34495e;
+            padding: 20px 10px;
+            text-align: center;
+            color: white;
+        }
+
+        nav {
+            background-color: #34495e;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            background-color: #2c3e50;
+            padding: 10px 20px;
+            margin: 0 10px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #1a252f;
+        }
+
+        main {
+            padding: 25px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        form div {
+            margin-bottom: 12px;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 4px;
+            font-weight: bold;
+        }
+
+        form input {
+            padding: 6px;
+            width: 100%;
+            max-width: 200px;
+            box-sizing: border-box;
+        }
+
+        form button[type="submit"] {
+            padding: 8px 15px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #000;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+
+        form button[type="cancelar"]:hover {
+            background-color: #333;
+            padding: 8px 15px;
+            font-size: 16px;
+            border: none;
+            border-radius: 4px;
+        }
+    </style>
+
+   <footer>
+        <p>&copy; 2025 Loja Orion Systems. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</head>
